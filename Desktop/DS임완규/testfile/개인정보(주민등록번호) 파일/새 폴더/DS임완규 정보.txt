@@ -1,0 +1,22 @@
+gmail id/pw
+wgim@datasecure.co.kr
+ybhe7660@
+
+EPP
+https://192.168.100.165
+wgim
+ybhe7660@
+
+NAS id/pw
+wgim
+ybhe7660@
+
+EPP가상서버
+https://192.168.100.200
+root
+epp@2011
+
+ezhelp id/pw
+datasecure1
+datasecure2
+데이타시큐어7
